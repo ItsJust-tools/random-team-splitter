@@ -22,16 +22,6 @@ const toolConfig = {
     brand: 'Random Team Splitter',
     icon: '👥',
   },
-  shortcuts: [
-    {
-      title: 'Team Splitter',
-      shortcuts: [
-        { keys: 'S', label: 'Split', description: 'shuffle names into teams' },
-        { keys: 'C', label: 'Copy teams', description: 'copy the team list to the clipboard' },
-        { keys: 'R', label: 'Reset', description: 'clear all inputs and teams' },
-      ],
-    },
-  ],
 } satisfies ToolConfig;
 
 export default toolConfig;

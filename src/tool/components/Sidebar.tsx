@@ -43,21 +43,6 @@ export const Sidebar: React.FC<SidebarProps> = ({ state }) => {
       </div>
 
       <div>
-        <h3 className="mb-2 font-medium text-gray-900 dark:text-gray-100">Keyboard shortcuts</h3>
-        <ul className="space-y-1 text-xs text-gray-600 dark:text-gray-300">
-          <li>
-            <kbd>S</kbd> — Split into teams
-          </li>
-          <li>
-            <kbd>C</kbd> — Copy teams
-          </li>
-          <li>
-            <kbd>R</kbd> — Reset inputs
-          </li>
-        </ul>
-      </div>
-
-      <div>
         <h3 className="mb-2 font-medium text-gray-900 dark:text-gray-100">Share</h3>
         <p className="text-xs text-gray-600 dark:text-gray-300">
           Use the toolbar share button to create a URL containing the current roster and settings;
