@@ -19,7 +19,7 @@ export const Toolbar: React.FC<ToolbarProps> = ({ state, onChange, onClear, onCo
           type="button"
           onClick={onSplit}
           data-testid="btn-toolbar-split"
-          className="rounded-md bg-emerald-500 px-4 py-1.5 text-xs font-medium text-white hover:bg-emerald-600"
+          className="h-11 rounded-md bg-emerald-700 px-4 text-xs font-medium text-white hover:bg-emerald-800"
         >
           Split
         </button>
@@ -28,7 +28,7 @@ export const Toolbar: React.FC<ToolbarProps> = ({ state, onChange, onClear, onCo
             type="button"
             onClick={onCopy}
             data-testid="btn-copy-result"
-            className="rounded-md border border-gray-300 px-3 py-1.5 text-xs font-medium text-gray-700 hover:bg-gray-100 dark:border-gray-700 dark:text-gray-300 dark:hover:bg-gray-800"
+            className="h-11 rounded-md border border-gray-300 px-3 text-xs font-medium text-gray-700 hover:bg-gray-100 dark:border-gray-700 dark:text-gray-300 dark:hover:bg-gray-800"
           >
             Copy teams
           </button>
@@ -38,7 +38,7 @@ export const Toolbar: React.FC<ToolbarProps> = ({ state, onChange, onClear, onCo
             type="button"
             onClick={() => onChange({ ...state, history: [] })}
             data-testid="btn-clear-history"
-            className="rounded-md bg-gray-100 px-3 py-1.5 text-xs font-medium text-gray-700 hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-300 dark:hover:bg-gray-700"
+            className="h-11 rounded-md bg-gray-100 px-3 text-xs font-medium text-gray-700 hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-300 dark:hover:bg-gray-700"
           >
             Clear history
           </button>
@@ -47,7 +47,7 @@ export const Toolbar: React.FC<ToolbarProps> = ({ state, onChange, onClear, onCo
           type="button"
           onClick={onClear}
           data-testid="btn-clear"
-          className="rounded-md bg-gray-100 px-3 py-1.5 text-xs font-medium text-gray-700 hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-300 dark:hover:bg-gray-700"
+          className="h-11 rounded-md bg-gray-100 px-3 text-xs font-medium text-gray-700 hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-300 dark:hover:bg-gray-700"
         >
           Reset
         </button>
